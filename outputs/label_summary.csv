@@ -1,0 +1,11 @@
+metric,label,count
+stain,CD3,270
+stain,CD45RO,262
+stain,CD8,261
+stain,HE,211
+stain,LAG3,218
+stain,PD1,215
+stain,TIM3,205
+region,CT,750
+region,IM,751
+region,N,141

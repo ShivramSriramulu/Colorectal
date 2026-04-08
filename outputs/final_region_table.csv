@@ -1,0 +1,5 @@
+model,test_region_acc,test_region_f1,test_region_roc,note
+single_task_stain,,,,N/A (stain-only)
+multi_task,,,,region repeated-seed incomplete for multi_task; fusion has seed 62 only
+fusion,0.854,0.8539,0.9113,region repeated-seed incomplete for multi_task; fusion has seed 62 only
+metadata_only,0.4911504424778761,0.4903421904108246,0.4995300751879699,metadata-only (weak)

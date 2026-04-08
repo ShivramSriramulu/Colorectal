@@ -1,0 +1,37 @@
+source,column
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,No.
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Pathology Code
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Recurrence
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Disease Free Survival (Days)
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Survival (Days)
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Survival Status
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Sex
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Age
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Tumor Location
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Tumor Side
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Tumor Size (cm)
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Tumor Type
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Histological Grade 
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,T Stage
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,N  Stage
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Lymph Node Involvement
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,M Stage
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,TNM Stage
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,"LVI
+Lymphovascular Invasion"
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,"VI
+Vascular Invasion"
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,"LI
+Lymphatic Invasion"
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Perineural Invasion
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Tumor Configuration
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Margine Involvement
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Tumor Budding
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Familial Hx
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Reccurence Type
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Metastasis
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,TLS
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Total TILs Tumor
+CRC_ICM_v1_Clinical_Data.xlsx :: CRC ICM v1 Clinical Data,Total TILs Normal
+CRC_ICM_v1_Clinical_Data.xlsx :: Description,Row Color
+CRC_ICM_v1_Clinical_Data.xlsx :: Description,Description

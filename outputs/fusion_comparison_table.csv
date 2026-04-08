@@ -1,0 +1,9 @@
+task,model,test_acc,test_f1,test_roc
+stain,image_single,0.761,0.757,
+stain,image_multitask,0.752,0.745,
+stain,metadata_only,0.143,0.126,
+stain,fusion_multitask,0.7699115044247787,0.7491832826206605,
+region,image_single,0.841,0.84,0.911
+region,image_multitask,0.823,0.822,0.914
+region,metadata_only,0.491,0.49,0.5
+region,fusion_multitask,0.8141592920353983,0.8129728877679698,0.8979479949874686

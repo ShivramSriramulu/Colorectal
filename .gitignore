@@ -1,0 +1,21 @@
+# Dataset (not hosted in repo)
+CRC_ICM_v1_Images/
+CRC_ICM_v1_Clinical_Data.xlsx
+
+# Model weights — individual files exceed GitHub 100MB limit
+checkpoints/
+*.pt
+
+# Local Python environment
+.venv/
+.venv_*/
+venv/
+
+# OS / Python
+.DS_Store
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.so
+.ipynb_checkpoints/

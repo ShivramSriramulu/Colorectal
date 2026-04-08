@@ -1,0 +1,7 @@
+task,split,model,accuracy,macro_f1,roc_auc
+stain,test,image_single,0.761,0.757,
+stain,test,image_multitask,0.752,0.745,
+stain,test,metadata_only,0.14342629482071714,0.1256329510575746,
+region,test,image_single,0.841,0.84,0.911
+region,test,image_multitask,0.823,0.822,0.914
+region,test,metadata_only,0.4911504424778761,0.4903421904108246,0.4995300751879699

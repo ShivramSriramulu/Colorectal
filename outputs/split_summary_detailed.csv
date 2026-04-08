@@ -1,0 +1,4 @@
+split,n_patients,n_images
+train,91,1147
+val,19,244
+test,20,251

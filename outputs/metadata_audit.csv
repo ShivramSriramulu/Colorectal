@@ -1,0 +1,35 @@
+column_name,dtype,missing_pct,proposed_role,notes
+No.,int64,0.0,identifier,
+Pathology Code,int64,0.0,identifier,
+Recurrence,object,0.0,leakage_risk,Outcome-related; exclude from features
+Disease Free Survival (Days),float64,13.1,leakage_risk,13.1% missing; Outcome-related; exclude from features
+Survival (Days),int64,0.0,leakage_risk,Outcome-related; exclude from features
+Survival Status,object,0.0,leakage_risk,Outcome-related; exclude from features
+Sex,object,0.0,candidate_feature,
+Age,int64,0.0,candidate_feature,
+Tumor Location,object,0.0,candidate_feature,
+Tumor Side,object,0.0,review_needed,
+Tumor Size (cm),float64,0.0,candidate_feature,
+Tumor Type,object,0.0,candidate_feature,
+Histological Grade ,object,0.0,candidate_feature,
+T Stage,object,0.0,candidate_feature,
+N  Stage,object,0.0,candidate_feature,
+Lymph Node Involvement,object,0.0,candidate_feature,
+M Stage,object,0.0,candidate_feature,
+TNM Stage,object,0.0,candidate_feature,
+"LVI
+Lymphovascular Invasion",object,0.0,candidate_feature,
+"VI
+Vascular Invasion",object,0.0,review_needed,
+"LI
+Lymphatic Invasion",object,0.0,review_needed,
+Perineural Invasion,object,0.0,candidate_feature,
+Tumor Configuration,object,0.0,review_needed,
+Margine Involvement,object,0.0,review_needed,
+Tumor Budding,object,0.0,candidate_feature,
+Familial Hx,object,0.0,review_needed,
+Reccurence Type,object,0.0,leakage_risk,Outcome-related; exclude from features
+Metastasis,object,0.0,leakage_risk,Outcome-related; exclude from features
+TLS,object,0.0,candidate_feature,
+Total TILs Tumor,float64,4.3,candidate_feature,4.3% missing
+Total TILs Normal,float64,52.2,high_missingness,52.2% missing

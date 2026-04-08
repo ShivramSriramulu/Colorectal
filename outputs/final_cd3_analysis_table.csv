@@ -1,0 +1,4 @@
+model,cd3_f1_mean,cd3_f1_std,cd3_f1_str
+fusion,0.5632,0.0969,0.5632 ± 0.0969
+multi_task,0.522,0.1428,0.5220 ± 0.1428
+single_task_stain,0.5804,0.0366,0.5804 ± 0.0366

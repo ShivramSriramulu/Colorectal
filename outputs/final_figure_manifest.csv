@@ -1,0 +1,9 @@
+figure,path,description
+figure_01_model_comparison.png,/Users/shivramsriramulu/Downloads/Colorectal Cancer Immune Cell Markers/figures/figure_01_model_comparison.png,"Bar chart: model comparison (stain F1, region F1, CD3 F1)"
+figure_02_per_class_stain_f1.png,/Users/shivramsriramulu/Downloads/Colorectal Cancer Immune Cell Markers/figures/figure_02_per_class_stain_f1.png,Bar chart: per-class stain F1 by model
+figure_03_cd3_comparison.png,/Users/shivramsriramulu/Downloads/Colorectal Cancer Immune Cell Markers/figures/figure_03_cd3_comparison.png,CD3 F1 comparison across models and seeds
+figure_04_stain_confusion_matrix.png,/Users/shivramsriramulu/Downloads/Colorectal Cancer Immune Cell Markers/figures/figure_04_stain_confusion_matrix.png,Stain confusion matrix (best single-task)
+figure_05_region_confusion_matrix.png,/Users/shivramsriramulu/Downloads/Colorectal Cancer Immune Cell Markers/figures/figure_05_region_confusion_matrix.png,Region confusion matrix (best single-task)
+figure_06_seed_stability_boxplot.png,/Users/shivramsriramulu/Downloads/Colorectal Cancer Immune Cell Markers/figures/figure_06_seed_stability_boxplot.png,Seed stability: stain F1 boxplot by model
+figure_07_gradcam_examples.png,/Users/shivramsriramulu/Downloads/Colorectal Cancer Immune Cell Markers/figures/figure_07_gradcam_examples.png,"Grad-CAM examples (HE, CD3, CD3 errors)"
+figure_08_umap_embeddings.png,/Users/shivramsriramulu/Downloads/Colorectal Cancer Immune Cell Markers/figures/figure_08_umap_embeddings.png,UMAP of penultimate-layer embeddings by stain/region

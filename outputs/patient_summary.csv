@@ -1,0 +1,6 @@
+metric,value
+unique_patients_images,130
+unique_patients_metadata,136
+matched_patients,130
+unmatched_image_patients,0
+unmatched_metadata_patients,6

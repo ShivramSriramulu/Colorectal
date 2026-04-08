@@ -1,0 +1,7 @@
+limitation,impact
+Small cohort (130 patients),"Limited statistical power, risk of overfitting"
+CD3 hardest class,Often confused with CD8 and CD45RO; F1 ~0.35–0.67 across seeds
+Region repeated-seed incomplete,Multi-task and fusion region metrics from single/partial seeds only
+Metadata-only very weak,Stain F1 0.13; region ROC-AUC ~0.50 (random)
+CPU-only training,Limited epochs; no large-scale hyperparameter search
+Single institution data,Generalizability to other centers unknown
